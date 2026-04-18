@@ -1,0 +1,112 @@
+<svg width="800" height="1200" viewBox="0 0 800 1200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0A0A15" />
+      <stop offset="100%" stop-color="#0a0a0f" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C9A84C" />
+      <stop offset="100%" stop-color="#9A7A30" />
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="20" stdDeviation="30" flood-color="#000" flood-opacity="0.8"/>
+    </filter>
+  </defs>
+
+  <!-- Phone Frame Group -->
+  <g transform="translate(180, 80)" filter="url(#shadow)">
+    <!-- Device bezel -->
+    <rect width="440" height="900" rx="55" fill="#181829" stroke="#252538" stroke-width="4" />
+    <!-- Screen -->
+    <rect x="10" y="10" width="420" height="880" rx="45" fill="url(#bg)" />
+    
+    <!-- Notch -->
+    <path d="M 140 10 L 160 40 L 280 40 L 300 10 Z" fill="#181829" />
+
+    <!-- Header -->
+    <text x="30" y="90" fill="#F0EDE6" font-family="-apple-system, sans-serif" font-size="26" font-weight="800">SpendWise</text>
+    <text x="30" y="115" fill="#9895A5" font-family="-apple-system, sans-serif" font-size="14">Track every penny with clarity</text>
+    
+    <circle cx="390" cy="95" r="22" fill="#12121F" stroke="#C9A84C" stroke-width="1.5"/>
+    <text x="390" y="103" fill="#C9A84C" font-family="-apple-system, sans-serif" font-size="26" font-weight="bold" text-anchor="middle">+</text>
+
+    <!-- Period selector -->
+    <rect x="120" y="145" width="200" height="36" rx="18" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    <text x="220" y="169" fill="#F0EDE6" font-family="-apple-system, sans-serif" font-size="15" font-weight="600" text-anchor="middle">April 2026</text>
+
+    <!-- Hero Card -->
+    <rect x="25" y="210" width="390" height="175" rx="28" fill="rgba(201,168,76,0.1)" stroke="#C9A84C" stroke-width="0.8" />
+    
+    <text x="50" y="250" fill="rgba(201,168,76,0.8)" font-family="-apple-system, sans-serif" font-size="12" font-weight="800" letter-spacing="1">TOTAL SPENT</text>
+    <text x="50" y="305" fill="#C9A84C" font-family="-apple-system, sans-serif" font-size="52" font-weight="800">$2,450.00</text>
+
+    <line x1="50" y1="335" x2="390" y2="335" stroke="rgba(201,168,76,0.2)" stroke-width="1" />
+    <text x="50" y="365" fill="#F0EDE6" font-family="-apple-system, sans-serif" font-size="15" font-weight="600">64 transactions</text>
+    <text x="390" y="365" fill="#F0EDE6" font-family="-apple-system, sans-serif" font-size="15" font-weight="600" text-anchor="end">$38 avg</text>
+
+    <!-- Categories Strip -->
+    <!-- Card 1 -->
+    <rect x="25" y="415" width="120" height="115" rx="16" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+    <text x="85" y="455" font-size="28" text-anchor="middle">🍽️</text>
+    <text x="85" y="485" fill="#9895A5" font-family="-apple-system, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Dining</text>
+    <text x="85" y="515" fill="#FF5A5A" font-family="-apple-system, sans-serif" font-size="18" font-weight="800" text-anchor="middle">$850</text>
+
+    <!-- Card 2 -->
+    <rect x="160" y="415" width="120" height="115" rx="16" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+    <text x="220" y="455" font-size="28" text-anchor="middle">🚗</text>
+    <text x="220" y="485" fill="#9895A5" font-family="-apple-system, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Transport</text>
+    <text x="220" y="515" fill="#4AAFDE" font-family="-apple-system, sans-serif" font-size="18" font-weight="800" text-anchor="middle">$420</text>
+
+    <!-- Card 3 -->
+    <rect x="295" y="415" width="120" height="115" rx="16" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+    <text x="355" y="455" font-size="28" text-anchor="middle">💻</text>
+    <text x="355" y="485" fill="#9895A5" font-family="-apple-system, sans-serif" font-size="13" font-weight="500" text-anchor="middle">Tech</text>
+    <text x="355" y="515" fill="#7C6FCD" font-family="-apple-system, sans-serif" font-size="18" font-weight="800" text-anchor="middle">$310</text>
+
+    <!-- Transactions Section -->
+    <text x="25" y="575" fill="#F0EDE6" font-family="-apple-system, sans-serif" font-size="20" font-weight="700">Transactions</text>
+    <text x="390" y="575" fill="#C9A84C" font-family="-apple-system, sans-serif" font-size="15" font-weight="600" text-anchor="end">See all →</text>
+    
+    <!-- Item 1 -->
+    <rect x="25" y="595" width="390" height="74" rx="18" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+    <rect x="40" y="612" width="40" height="40" rx="12" fill="rgba(255,255,255,0.05)" />
+    <text x="60" y="640" font-size="20" text-anchor="middle">☕</text>
+    <text x="95" y="628" fill="#F0EDE6" font-family="-apple-system, sans-serif" font-size="16" font-weight="700">Artisan Coffee</text>
+    <text x="95" y="650" fill="#5C5A6E" font-family="-apple-system, sans-serif" font-size="12" font-weight="500">Food &amp; Dining · Today, 8:45 AM</text>
+    <text x="400" y="640" fill="#FF5A5A" font-family="-apple-system, sans-serif" font-size="16" font-weight="700" text-anchor="end">-$5.40</text>
+
+    <!-- Item 2 -->
+    <rect x="25" y="680" width="390" height="74" rx="18" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+    <rect x="40" y="697" width="40" height="40" rx="12" fill="rgba(255,255,255,0.05)" />
+    <text x="60" y="725" font-size="20" text-anchor="middle">🛒</text>
+    <text x="95" y="713" fill="#F0EDE6" font-family="-apple-system, sans-serif" font-size="16" font-weight="700">Whole Foods Market</text>
+    <text x="95" y="735" fill="#5C5A6E" font-family="-apple-system, sans-serif" font-size="12" font-weight="500">Groceries · Yesterday</text>
+    <text x="400" y="725" fill="#FF5A5A" font-family="-apple-system, sans-serif" font-size="16" font-weight="700" text-anchor="end">-$142.30</text>
+
+    <!-- Item 3 -->
+    <rect x="25" y="765" width="390" height="74" rx="18" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+    <rect x="40" y="782" width="40" height="40" rx="12" fill="rgba(255,255,255,0.05)" />
+    <text x="60" y="810" font-size="20" text-anchor="middle">🎬</text>
+    <text x="95" y="798" fill="#F0EDE6" font-family="-apple-system, sans-serif" font-size="16" font-weight="700">Netflix Subscription</text>
+    <text x="95" y="820" fill="#5C5A6E" font-family="-apple-system, sans-serif" font-size="12" font-weight="500">Entertainment · Last week</text>
+    <text x="400" y="810" fill="#FF5A5A" font-family="-apple-system, sans-serif" font-size="16" font-weight="700" text-anchor="end">-$15.99</text>
+
+    <!-- Bottom Navigation Bar -->
+    <path d="M 10 900 V 845 A 45 45 0 0 1 55 800 H 385 A 45 45 0 0 1 430 845 V 900 Z" fill="#12121F" stroke="#252538" stroke-width="1" />
+    
+    <!-- Home Tab -->
+    <text x="90" y="845" font-size="24" text-anchor="middle">🏠</text>
+    <text x="90" y="865" fill="#C9A84C" font-family="-apple-system, sans-serif" font-size="12" font-weight="800" text-anchor="middle">HOME</text>
+
+    <!-- Reports Tab -->
+    <text x="220" y="845" font-size="24" text-anchor="middle" opacity="0.4">📊</text>
+    <text x="220" y="865" fill="#9895A5" font-family="-apple-system, sans-serif" font-size="12" font-weight="600" text-anchor="middle">REPORTS</text>
+
+    <!-- Budget Tab -->
+    <text x="350" y="845" font-size="24" text-anchor="middle" opacity="0.4">🎯</text>
+    <text x="350" y="865" fill="#9895A5" font-family="-apple-system, sans-serif" font-size="12" font-weight="600" text-anchor="middle">BUDGET</text>
+
+    <!-- Home indicator -->
+    <rect x="150" y="880" width="140" height="5" rx="2.5" fill="#F0EDE6" opacity="0.3" />
+  </g>
+</svg>

@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="frontend/assets/promo/preview_banner.png" width="100%" alt="SpendWise Banner" />
+  <img src="frontend/assets/promo/preview_banner.svg" width="100%" alt="SpendWise Banner" />
   <h1>💰 SpendWise – Expense Tracker</h1>
   <p><strong>A full-stack, premium luxury expense tracking mobile experience.</strong></p>
 </div>
@@ -9,7 +9,7 @@
 ## 📸 Premium Interface Showcase
 
 <div align="center">
-  <img src="frontend/assets/promo/mobile_mockup.png" width="80%" alt="SpendWise Mobile UI" />
+  <img src="frontend/assets/promo/mobile_mockup.svg" width="80%" alt="SpendWise Mobile UI" />
   <p><em>Experience the Dark Luxury aesthetic featuring gold accents and glassmorphism.</em></p>
 </div>
 
